@@ -1,0 +1,11 @@
+bin/
+obj/
+out/
+*.log
+*.err
+*.zip
+test-output/
+concepts/
+.vs/
+*.user
+settings.json
