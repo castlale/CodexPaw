@@ -1,3 +1,10 @@
+# CodexPaw
+
+An unofficial crayon-style Windows desktop pet that reacts to typing and mouse movement and shows Codex task progress.
+
+<details>
+<summary>简体中文</summary>
+
 # 戴安娜 · CodexPaw 0.3.2
 
 戴安娜会跟着你的键鼠动作工作，也会用表情和气泡显示 Codex 的任务状态。这款非官方 Windows 桌宠独立运行，不依赖 Clawd on Desk 或 KuroCat。
@@ -54,3 +61,5 @@ dotnet publish -c Release --no-build -o out\Diana
 这是基于《识质存在》（PRAGMATA）戴安娜头像制作的非官方同人项目，与 Capcom 和 OpenAI 均无隶属或合作关系。程序将 `Avatar.jpg` 嵌入 DLL，用于脸、头发、衣领和蜡笔纹理。手臂、袖口、键鼠和对话框由程序绘制。
 
 角色和原画的相关权利归各自权利人所有。尚未确认原画的公开分发授权，本仓库未授予第三方素材的再使用许可。
+
+</details>
